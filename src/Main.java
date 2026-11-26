@@ -1,0 +1,62 @@
+import java.util.ArrayList;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Persona> lista = new ArrayList<>();
+        try{    //objeto válido
+            Persona p = new Persona("01", "Jorge",25, 1.58);
+            System.out.println(p);
+            System.out.println("Objeto creado con exito");
+
+
+        }catch (IllegalArgumentException e){
+            System.out.println("Error " + e.getMessage());
+        }
+
+        try {
+            //Edad inválida
+            Persona p = new Persona("02","", -5, 1.78 );
+        } catch (IllegalArgumentException e) {
+            System.out.println("Error " + e.getMessage());
+        }
+        try{
+            //Error de estatura invalida 3 metros
+            Persona p = new Persona("03", "Jose",25, 1.58);
+            p.setEstatura(3.0);
+
+        }catch (IllegalArgumentException e){
+            System.out.println("Error " + e.getMessage());
+        }
+        try{
+            Empleado e = new Empleado("100", "Jose Luis Ramirez",
+                    25, 1.58, "QA", 2000);
+            System.out.println(e);
+            System.out.println("Empleado creado exitosamente ");
+
+        } catch (IllegalArgumentException e) {
+            System.out.println("Error" + e.getMessage());
+        }
+        try {
+            Empleado e = new Empleado("125", "Juan Quintana", 28,1.50,
+            "Dev", 0);
+        }catch (IllegalArgumentException e){
+            System.out.println("Error" + e.getMessage());
+        }
+        try {
+            Empleado e = new Empleado(" ", "Cristhian", 28,1.50,
+                    "Soporte", 0);
+        }catch (IllegalArgumentException e){
+            System.out.println("Error" + e.getMessage());
+        }
+
+        lista.add(new Persona("01","Ivan", 32, 1.58));
+        lista.add(new Persona("02","Gregorio", 35, 1.60));
+        lista.add(new Empleado("03","Daniel", 45,
+                1.99, "QA", 25000));
+        lista.add(new Empleado("04","Alexander", 45,
+                1.50, "Gerente", 7000));
+        for (Persona p: lista){
+            System.out.println(p);
+
+        }
+    }
+}
