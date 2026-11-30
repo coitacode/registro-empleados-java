@@ -55,7 +55,7 @@ public class Main {
         lista.add(new Empleado("04","Alexander", 45,
                 1.50, "Gerente", 7000));
         double totalSueldo=0;
-        double acomulador =0;
+
         for (Persona p: lista){
             System.out.println(p);
             if(p instanceof Empleado e){
