@@ -35,6 +35,17 @@ public class Empleado extends Persona{
     }
 
     @Override
+    public double calcularSueldo() {
+        return getSueldo();
+    }
+
+    @Override
+    public void presentarse(){
+        super.presentarse();
+        System.out.println("mi puesto es: " + getPuesto());
+
+    }
+    @Override
     public String toString() {
         return super.toString() + " { Empleado: "+
                 "puesto='" + puesto + '\'' +

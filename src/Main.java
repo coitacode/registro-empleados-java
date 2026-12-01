@@ -65,5 +65,13 @@ public class Main {
 
         }
         System.out.println("Total sueldos " +  totalSueldo);
+        double totalSueldo2=0;
+
+        for (Persona p: lista){
+            totalSueldo2 += p.calcularSueldo();
+
+        }
+        System.out.println(totalSueldo2);
     }
+
 }

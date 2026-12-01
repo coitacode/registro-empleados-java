@@ -50,6 +50,16 @@ public class Persona {
       }
     this.estatura = estatura;
   }
+  public double calcularSueldo(){
+        return 0;
+  }
+  public int promedioEdad(){
+        return edad;
+  }
+
+  public void presentarse(){
+      System.out.println("Hola soy " + getNombre());
+  }
 
   @Override
   public String toString() {
