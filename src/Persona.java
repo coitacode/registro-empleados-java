@@ -1,4 +1,4 @@
-public class Persona {
+public abstract class Persona {
   //atributos
     private String id;
     private String nombre;
@@ -50,9 +50,7 @@ public class Persona {
       }
     this.estatura = estatura;
   }
-  public double calcularSueldo(){
-        return 0;
-  }
+  public abstract double calcularSueldo();
   public int promedioEdad(){
         return edad;
   }
