@@ -58,6 +58,9 @@ public class Main {
                 1.99, "QA", 25000));
         lista.add(new Empleado("04","Alexander", 45,
                 1.50, "Gerente", 7000));
+        lista.add(new Becario("B-01", "van hollen", 25, 1.58, 5000));
+        lista.add(new Becario("B-02", "Joan", 89, 1.45, 800));
+
         double totalSueldo=0;
 
         for (Persona p: lista){
@@ -76,6 +79,7 @@ public class Main {
 
         }
         System.out.println(totalSueldo2);
-    }
 
+
+    }
 }
