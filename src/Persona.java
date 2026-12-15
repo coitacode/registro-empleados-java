@@ -1,71 +1,74 @@
-public abstract class Persona {
-  //atributos
-    private String id;
-    private String nombre;
-    private int edad;
-    private double estatura;
+import java.time.LocalDate;
 
-    public Persona(String id, String nombre,
-                   int edad, double estatura){
-      setId(id);
-      setEdad(edad);
-      setNombre(nombre);
-      setEstatura(estatura);
+public class Persona {
+  //atributos
+    private int id;
+    private String nombre;
+    private String apellidoPaterno;
+    private String apellidoMaterno;
+    private LocalDate fechaNacimiento;
+    private String telefono;
+    private String email;
+
+    public Persona(int id, String nombre, String apellidoPaterno, String apellidoMaterno,
+                   LocalDate fechaNacimiento, String telefono, String email){
+
 
     }
 
-  public String getId() {
-    return id;
-  }
-  private void setId(String id) {
-      if(id==null ||id.isBlank()){
-          throw new IllegalArgumentException(" Id no puede estar vacio o null");
-      }
-    this.id = id;
-  }
-  public String getNombre() {
-    return nombre;
-  }
-  public void setNombre(String nombre) {
-      if(nombre == null || nombre.isBlank()){
-          throw new IllegalArgumentException("Nombre no puede estar vacio o null");
-      }
-    this.nombre = nombre;
-  }
-  public int getEdad() {
-    return edad;
-  }
-  public void setEdad(int edad) {
-      if (edad<0 || edad >120){
-          throw new IllegalArgumentException("Edad invalida");
-      }
-    this.edad = edad;
-  }
-  public double getEstatura() {
-    return estatura;
-  }
-  public void setEstatura(double estatura) {
-      if (estatura<=0 || estatura >2.5){
-          throw new IllegalArgumentException("Estatura invalida");
-      }
-    this.estatura = estatura;
-  }
-  public abstract double calcularSueldo();
-  public int promedioEdad(){
-        return edad;
-  }
+    public int getId() {
+        return id;
+    }
 
-  public void presentarse(){
-      System.out.println("Hola soy " + getNombre());
-  }
+    public void setId(int id) {
+        this.id = id;
+    }
 
-  @Override
-  public String toString() {
-    return "Persona{" +
-            "id='" + id + '\'' +
-            ", nombre='" + nombre + '\'' +
-            ", edad=" + edad +
-            ", estatura=" + estatura +
-            '}';
-  }
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getApellidoPaterno() {
+        return apellidoPaterno;
+    }
+
+    public void setApellidoPaterno(String apellidoPaterno) {
+        this.apellidoPaterno = apellidoPaterno;
+    }
+
+    public String getApellidoMaterno() {
+        return apellidoMaterno;
+    }
+
+    public void setApellidoMaterno(String apellidoMaterno) {
+        this.apellidoMaterno = apellidoMaterno;
+    }
+
+    public LocalDate getFechaNacimiento() {
+        return fechaNacimiento;
+    }
+
+    public void setFechaNacimiento(LocalDate fechaNacimiento) {
+        this.fechaNacimiento = fechaNacimiento;
+    }
+
+    public String getTelefono() {
+        return telefono;
+    }
+
+    public void setTelefono(String telefono) {
+        this.telefono = telefono;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
 }

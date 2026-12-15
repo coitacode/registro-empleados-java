@@ -3,7 +3,7 @@ public class Main {
     public static void main(String[] args) {
         ArrayList<Persona> lista = new ArrayList<>();
         try{    //objeto válido
-            Persona p = new Empleado("01", "Jorge",25, 1.58,
+            Persona p = new Empleado(1, "Jorge",25, 1.58,
                     "Contador", 80000);
             System.out.println(p);
             System.out.println("Objeto creado con exito");
@@ -15,13 +15,13 @@ public class Main {
 
         try {
             //Edad inválida
-            Persona p = new Empleado("02","", -5, 1.78,"Recursos humanos", 60000 );
+            Persona p = new Empleado(2,"", -5, 1.78,"Recursos humanos", 60000 );
         } catch (IllegalArgumentException e) {
             System.out.println("Error " + e.getMessage());
         }
         try{
             //Error de estatura invalida 3 metros
-            Persona p = new Empleado("03", "Jose",25, 1.58,
+            Persona p = new Empleado(3, "Jose",25, 1.58,
                     "Gerente", 59000);
             p.setEstatura(3.0);
 
@@ -29,7 +29,7 @@ public class Main {
             System.out.println("Error " + e.getMessage());
         }
         try{
-            Empleado e = new Empleado("100", "Jose Luis Ramirez",
+            Empleado e = new Empleado(100, "Jose Luis Ramirez",
                     25, 1.58, "QA", 2000);
             System.out.println(e);
             System.out.println("Empleado creado exitosamente ");
@@ -38,28 +38,26 @@ public class Main {
             System.out.println("Error" + e.getMessage());
         }
         try {
-            Empleado e = new Empleado("125", "Juan Quintana", 28,1.50,
+            Empleado e = new Empleado(125, "Juan Quintana", 28,1.50,
             "Dev", 0);
         }catch (IllegalArgumentException e){
             System.out.println("Error" + e.getMessage());
         }
         try {
-            Empleado e = new Empleado(" ", "Cristhian", 28,1.50,
+            Empleado e = new Empleado(-5, "Cristhian", 28,1.50,
                     "Soporte", 0);
         }catch (IllegalArgumentException e){
             System.out.println("Error" + e.getMessage());
         }
 
-        lista.add(new Empleado("01","Ivan", 32, 1.58,
+        lista.add(new Empleado(1,"Ivan", 32, 1.58,
                 "CEO", 20000 ));
-        lista.add(new Empleado("02","Gregorio", 35, 1.60,
+        lista.add(new Empleado(2,"Gregorio", 35, 1.60,
                 "ANALISTA", 80000));
-        lista.add(new Empleado("03","Daniel", 45,
+        lista.add(new Empleado(3,"Daniel", 45,
                 1.99, "QA", 25000));
-        lista.add(new Empleado("04","Alexander", 45,
+        lista.add(new Empleado(4,"Alexander", 45,
                 1.50, "Gerente", 7000));
-        lista.add(new Becario("B-01", "van hollen", 25, 1.58, 5000));
-        lista.add(new Becario("B-02", "Joan", 89, 1.45, 800));
 
         double totalSueldo=0;
 

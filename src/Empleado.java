@@ -3,7 +3,7 @@ public class Empleado extends Persona{
     private String puesto;
     private double  sueldo;
 
-    public Empleado(String id, String nombre, int edad, double estatura,
+    public Empleado(int id, String nombre, int edad, double estatura,
     String puesto, double sueldo){
 
         super(id, nombre,edad,estatura);
